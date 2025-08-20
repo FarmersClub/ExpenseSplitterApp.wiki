@@ -1,8 +1,10 @@
 ## Technology
-* Frontend: React
-* Backend: Django FastAPI
+* Frontend: React + Tailwind, S3+Cloud
+* Backend: Django FastAPI, Elastic Beanstalk or ECS Fargate, SNS*, API Gateway + Cognito, 
 * DB: PostgreSQL
-* Devops: IAM Roles, 
+* Devops: IAM Roles, Cloudwatch, AWS Budgets.
+
+*Advanced
 
 ## 🔹 Core Features (MVP – must-have)
 
@@ -86,7 +88,7 @@
   * [ ] Build reusable components (Navbar, Button, Card).
   * [ ] Connect forms to backend API.
 
-* **Backend (Node.js / Express or Django / FastAPI)**
+* **Backend (Django x FastAPI)**
 
   * [ ] Initialize project + environment setup.
   * [ ] Design database schema (Users, Groups, Expenses, Balances).
@@ -96,7 +98,7 @@
 * **AWS/DevOps**
 
   * [ ] Set up AWS account + IAM roles.
-  * [ ] Use **RDS (Postgres/MySQL)** for database.
+  * [ ] Use **RDS (Postgres)** for database.
   * [ ] Host backend on **Elastic Beanstalk** or **ECS Fargate**.
   * [ ] Host frontend on **S3 + CloudFront**.
 
