@@ -98,7 +98,7 @@
 * **AWS/DevOps**
 
   * [ ] Set up AWS account + IAM roles.
-  * [ ] Use **RDS (Postgres)** for database.
+  * [ ] [Use **RDS (Postgres)** for database.](https://github.com/FarmersClub/ExpenseSplitterApp/issues/5)
   * [ ] Host backend on **Elastic Beanstalk** or **ECS Fargate**.
   * [ ] Host frontend on **S3 + CloudFront**.
 
