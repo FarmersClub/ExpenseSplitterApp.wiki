@@ -17,7 +17,7 @@
   * Maintain a friend list.
 * **Add Expenses**
 
-  * Record an expense with description, date, payer, and amount.
+  * Record an expense with description, date, payer, category and amount.
   * Assign participants (split equally or split unequally - type actual value).
 * **Automatic Balance Calculation**
 
@@ -34,26 +34,23 @@
 * **Multiple Currencies**
 
   * Handle expenses in different currencies (auto-convert if possible).
-* **Expense Categories & Tags**
 
-  * Food, Travel, Rent, Utilities, etc. for better tracking.
-* **Reminders/Notifications**
+* **Notifications**
 
   * Notify users about new expenses or pending dues.
 * **Simple Reports**
 
   * Monthly/weekly expense summary by category or group.
-* **Export**
+* **Smart Settlement Suggestions**
 
-  * Export balances/expenses to CSV or PDF.
+  * Minimize number of transactions to settle all debts.
+* **Proof of Payment Pic**
 
+  * Upload proof of payment upon settling
 ---
 
 ## 🔹 Advanced Features (premium/scale-up)
 
-* **Smart Settlement Suggestions**
-
-  * Minimize number of transactions to settle all debts.
 * **Recurring Expenses**
 
   * Auto-split rent, subscriptions, utilities.
@@ -69,6 +66,10 @@
 * **Analytics & Insights**
 
   * Spending trends, top categories, personal vs. group expenses.
+
+* **Export**
+
+  * Export balances/expenses to CSV or PDF.
 
 ***
 
