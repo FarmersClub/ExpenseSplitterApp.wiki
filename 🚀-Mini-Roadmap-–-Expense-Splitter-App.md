@@ -90,7 +90,7 @@
 
 * **Backend (Django x FastAPI)**
 
-  * [ ] Initialize project + environment setup.
+  * [ ] [Initialize project + environment setup](https://github.com/FarmersClub/ExpenseSplitterApp/issues/3)
   * [ ] Design database schema (Users, Groups, Expenses, Balances).
   * [ ] Implement authentication (JWT-based).
   * [ ] CRUD APIs: Users, Groups, Friends.
@@ -98,7 +98,7 @@
 * **AWS/DevOps**
 
   * [ ] Set up AWS account + IAM roles.
-  * [ ] [Use **RDS (Postgres)** for database.](https://github.com/FarmersClub/ExpenseSplitterApp/issues/5)
+  * [ ] Use **RDS (Postgres)** for database.
   * [ ] Host backend on **Elastic Beanstalk** or **ECS Fargate**.
   * [ ] Host frontend on **S3 + CloudFront**.
 
