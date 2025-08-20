@@ -1,16 +1,24 @@
+## Technology
+* Frontend: React
+* Backend: Django FastAPI
+* DB: PostgreSQL
+* Devops: IAM Roles, 
+
 ## 🔹 Core Features (MVP – must-have)
 
 * **User Accounts & Authentication**
 
-  * Sign up/login with email, Google, or GitHub.
+  * Sign up/login with email (+Google).
 * **Groups & Friends**
 
   * Create groups (e.g., "Trip to Cebu", "Office Lunch").
-  * Add friends to groups or maintain a friend list.
+  * Add friends to groups 
+  * Add friends
+  * Maintain a friend list.
 * **Add Expenses**
 
   * Record an expense with description, date, payer, and amount.
-  * Assign participants (split equally or custom shares).
+  * Assign participants (split equally or split unequally - type actual value).
 * **Automatic Balance Calculation**
 
   * Track who owes whom.
