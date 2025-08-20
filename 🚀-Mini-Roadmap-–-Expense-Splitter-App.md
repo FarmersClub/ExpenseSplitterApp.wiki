@@ -83,7 +83,7 @@
 
 * **Frontend (React / Next.js)**
 
-  * [ ] Set up project structure (React + Tailwind).
+  * [x] Set up project structure (React + Tailwind).
   * [ ] Create login/signup pages.
   * [ ] Build reusable components (Navbar, Button, Card).
   * [ ] Connect forms to backend API.
