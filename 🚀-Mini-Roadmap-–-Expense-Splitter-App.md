@@ -83,7 +83,7 @@
 
 * **Frontend (React / Next.js)**
 
-  * [x] Set up project structure (React + Tailwind).
+  * [x] [Set up project structure (React + Tailwind)](https://github.com/FarmersClub/ExpenseSplitterApp/issues/2).
   * [ ] Create login/signup pages.
   * [ ] Build reusable components (Navbar, Button, Card).
   * [ ] Connect forms to backend API.
